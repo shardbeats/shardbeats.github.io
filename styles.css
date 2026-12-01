@@ -93,7 +93,7 @@ nav .container { display: flex; align-items: center; justify-content: space-betw
   flex: none;
 }
 
-.lead { font-size: 18px; max-width: 56ch; }
+.lead { font-size: 18px; max-width: 56ch; color: var(--text); }
 
 .cta-row {
   display: flex;
@@ -102,8 +102,6 @@ nav .container { display: flex; align-items: center; justify-content: space-betw
   flex-wrap: wrap;
   margin-top: 28px;
 }
-
-.lang-switch { margin-top: 22px; font-size: 14px; }
 
 .dest-list {
   list-style: none;
@@ -118,7 +116,7 @@ nav .container { display: flex; align-items: center; justify-content: space-betw
   display: block;
   padding: 12px 16px;
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: 16px;
   text-decoration: none;
 }
 
