@@ -74,6 +74,8 @@ nav,section,footer{position:relative;z-index:1;}
     .tag{display:inline-block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:4px 10px;border-radius:999px;background:rgba(245,166,35,.15);color:var(--amber);}
     .tag.fork{background:rgba(146,149,154,.15);color:var(--muted);}
     .tag.version{background:rgba(124,58,237,.18);color:#c4b5fd;}
+    .card.featured{grid-column:1/-1;border-color:var(--amber);}
+    .tag.start{background:var(--amber);color:var(--onaccent);}
     .links{display:flex;gap:10px;margin-top:8px;flex-wrap:wrap;}
     .dl-btn{display:inline-flex;align-items:center;gap:6px;background:var(--amber);color:var(--onaccent);font-weight:700;font-size:13px;padding:9px 16px;border-radius:999px;transition:transform .15s ease,background .15s ease;box-shadow:0 4px 12px rgba(245,166,35,.2);}
     .dl-btn:hover{background:var(--amber2);transform:translateY(-1px);text-decoration:none;box-shadow:0 6px 16px rgba(245,166,35,.35);}
