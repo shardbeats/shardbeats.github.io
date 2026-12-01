@@ -107,6 +107,10 @@ a.logo{color:var(--text);text-decoration:none;}
 
 /* ===== Include grid ===== */
 .includes-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px;}
+.includes-grid.includes-hero{grid-template-columns:repeat(2,1fr);max-width:560px;margin-left:auto;margin-right:auto;}
+.includes-list{list-style:none;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:center;margin:24px 0 0;padding:0;font-size:14px;color:var(--muted);}
+.includes-list li{display:flex;align-items:center;gap:8px;}
+.includes-list li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--amber);flex:none;}
 @media (max-width:768px){.includes-grid{grid-template-columns:1fr;}}
 .include-item{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px;text-align:center;}
 .include-item .num{font-size:32px;font-weight:800;color:var(--amber);}
