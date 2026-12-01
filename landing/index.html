@@ -226,10 +226,11 @@
             <p>Sin tarjeta. Solo tu correo.</p>
             <form action="https://hotmail.us12.list-manage.com/subscribe/post?u=12fdd35af3ef02ae3965c4142&amp;id=6f64dc4fab&amp;f_id=00e189e3f0" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate" target="_blank" novalidate>
               <label for="mce-EMAIL">Tu correo</label>
-              <input type="email" name="EMAIL" id="mce-EMAIL" aria-label="Tu correo electrónico" placeholder="tu@email.com" aria-describedby="form-status" required value="" />
-              <input type="text" name="FNAME" id="mce-FNAME" aria-label="Tu nombre" placeholder="Tu nombre (opcional)" value="" class="fname-input" />
+              <input type="email" name="EMAIL" id="mce-EMAIL" aria-label="Tu correo electrónico" placeholder="tu@email.com" aria-describedby="form-status" autocomplete="email" inputmode="email" maxlength="254" required value="" />
+              <label for="mce-FNAME">Tu nombre (opcional)</label>
+              <input type="text" name="FNAME" id="mce-FNAME" aria-label="Tu nombre" placeholder="Tu nombre (opcional)" autocomplete="name" maxlength="100" value="" class="fname-input" />
               <label class="consent-check">
-                <input type="checkbox" name="CONSENT" id="mce-CONSENT" value="yes" required />
+                <input type="checkbox" name="CONSENT" id="mce-CONSENT" value="yes" aria-describedby="form-status" required />
                 <span>Quiero recibir el pack y los packs semanales por email. He leído la <a href="privacy.html">política de privacidad</a>.</span>
               </label>
               <div hidden=""><input type="hidden" name="tags" value="10510917" /></div>
@@ -440,6 +441,8 @@
         emailInput.removeAttribute('aria-invalid');
         status.textContent='Listo, revisa tu bandeja.';
         document.getElementById('form-status').focus();
+        var submitBtn = document.getElementById('mc-embedded-subscribe');
+        if (submitBtn) { submitBtn.disabled = true; setTimeout(function(){ submitBtn.disabled = false; }, 8000); }
         gtag('event', 'generate_lead', { form: 'pack_gratis', language: 'es' });
         setTimeout(function(){ var d=document.getElementById('dl-now'); if(d) d.style.display='block'; }, 800);
       });

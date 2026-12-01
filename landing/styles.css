@@ -66,6 +66,7 @@ h3{font-size:20px;font-weight:700;}
   transition:transform .15s ease, background .15s ease;
 }
 .btn:hover{background:var(--amber2);transform:translateY(-1px);}
+.btn:disabled{opacity:.6;cursor:not-allowed;transform:none;}
 .btn-purple{background:var(--purple);color:#fff;}
 .btn-purple:hover{background:var(--purple2);}
 .btn-amber{background:var(--amber);color:var(--onaccent);}
