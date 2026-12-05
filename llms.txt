@@ -1,0 +1,61 @@
+# ShardBeats
+
+> Hub of Mexican beatmaker Dario Garcia (Shard Btmkr): 7 free offline tools for beatmakers (TRAKK SUITE), honest Spanish/English beatmaking guides backed by his own YouTube videos, free beat pack (WAV + stems), and browser web-tools. No accounts, no cloud. Apps licensed GPL-3.0-only. Site content CC BY-NC-SA 4.0.
+
+Canonical site: https://shardbeats.github.io/
+Spanish (default): https://shardbeats.github.io/
+English: https://shardbeats.github.io/en/
+Last updated: 2026-12-05
+Author: Dario Garcia (Shard Btmkr), La Piedad, Michoacan, Mexico
+Source: https://github.com/shardbeats
+Contact: https://github.com/shardbeats
+
+## Start here
+
+- [ShardBeats home (ES)](https://shardbeats.github.io/) — free offline tools + free beat packs for beatmakers.
+- [ShardBeats home (EN)](https://shardbeats.github.io/en/) — same hub in English.
+- [TRAKK SUITE tools (ES)](https://shardbeats.github.io/tools/) — the 7 free offline tools. [English](https://shardbeats.github.io/tools/en/)
+- [Free beat pack (ES)](https://shardbeats.github.io/landing/) — 5 beats in WAV + 25 stems, royalty-free. [English](https://shardbeats.github.io/landing/en/)
+- [Tutorials (ES)](https://shardbeats.github.io/tutoriales/) — honest beatmaking guides with own videos. [English](https://shardbeats.github.io/tutoriales/en/)
+- [Web tools (ES)](https://shardbeats.github.io/web-tools/) — delay/reverb and metronome in the browser. [English](https://shardbeats.github.io/web-tools/en/)
+
+## Tools (detail pages)
+
+- [TRAKKSTUDIO](https://shardbeats.github.io/tools/trakkstudio/) — organize, convert to SP-404MK2 WAV and peak-normalize in one window. [English](https://shardbeats.github.io/tools/en/trakkstudio/)
+- [TRAKKCONVERTER](https://shardbeats.github.io/tools/trakkconverter/) — batch-convert sample libraries to SP-404MK2 WAV. [English](https://shardbeats.github.io/tools/en/trakkconverter/)
+- [TRAKKNORMALIZER](https://shardbeats.github.io/tools/trakknormalizer/) — per-clip peak normalization. [English](https://shardbeats.github.io/tools/en/trakknormalizer/)
+- [TRAKKNAME](https://shardbeats.github.io/tools/trakkname/) — beat title generator EN/ES, Android build available. [English](https://shardbeats.github.io/tools/en/trakkname/)
+- [TRAKKOUT](https://shardbeats.github.io/tools/trakkout/) — beat + artwork to 1080p MP4 for YouTube via FFmpeg. [English](https://shardbeats.github.io/tools/en/trakkout/)
+- [TRAKKLICENSE](https://shardbeats.github.io/tools/trakklicense/) — beat license contracts as PDF EN/ES, offline. [English](https://shardbeats.github.io/tools/en/trakklicense/)
+- [TRAKKART](https://shardbeats.github.io/tools/trakkart/) — offline cover-art studio with dither and animation. [English](https://shardbeats.github.io/tools/en/trakkart/)
+
+## Tutorials (pillars)
+
+- [FL Studio + IA](https://shardbeats.github.io/tutoriales/fl-studio-ia/) / [EN](https://shardbeats.github.io/tutoriales/en/fl-studio-ia/)
+- [Partes de un beat](https://shardbeats.github.io/tutoriales/partes-de-un-beat/) / [EN](https://shardbeats.github.io/tutoriales/en/partes-de-un-beat/)
+- [Bass lines en FL Studio](https://shardbeats.github.io/tutoriales/bass-lines-fl-studio/) / [EN](https://shardbeats.github.io/tutoriales/en/bass-lines-fl-studio/)
+- [Preparar samples para SP-404MK2](https://shardbeats.github.io/tutoriales/sp-404-mk2-preparar-samples/) / [EN](https://shardbeats.github.io/tutoriales/en/sp-404-mk2-preparar-samples/)
+- [Subir beats a YouTube](https://shardbeats.github.io/tutoriales/subir-beats-a-youtube/) / [EN](https://shardbeats.github.io/tutoriales/en/subir-beats-a-youtube/)
+- [Mezclas home studio](https://shardbeats.github.io/tutoriales/mezclas-home-studio/) / [EN](https://shardbeats.github.io/tutoriales/en/mezclas-home-studio/)
+- [Beats lofi + drumkit](https://shardbeats.github.io/tutoriales/beats-lofi-drumkit/) / [EN](https://shardbeats.github.io/tutoriales/en/beats-lofi-drumkit/)
+- [Efectos en FL Studio](https://shardbeats.github.io/tutoriales/efectos-fl-studio/) / [EN](https://shardbeats.github.io/tutoriales/en/efectos-fl-studio/)
+- [Progresiones boombap faciles](https://shardbeats.github.io/tutoriales/progresiones-boombap-faciles/) / [EN](https://shardbeats.github.io/tutoriales/en/progresiones-boombap-faciles/)
+- [Drums y 808 que pegan](https://shardbeats.github.io/tutoriales/drums-808-que-pegan/) / [EN](https://shardbeats.github.io/tutoriales/en/drums-808-que-pegan/)
+- [Sampling y chops limpios](https://shardbeats.github.io/tutoriales/sampling-chops-limpios/) / [EN](https://shardbeats.github.io/tutoriales/en/sampling-chops-limpios/)
+- [Mezcla por familia](https://shardbeats.github.io/tutoriales/mezcla-home-studio-por-familia/) / [EN](https://shardbeats.github.io/tutoriales/en/mezcla-home-studio-por-familia/)
+- [Workflow FL Studio vintage boombap](https://shardbeats.github.io/tutoriales/workflow-fl-studio-vintage-boombap/) / [EN](https://shardbeats.github.io/tutoriales/en/workflow-fl-studio-vintage-boombap/)
+- [Exportar y vender beats](https://shardbeats.github.io/tutoriales/exportar-vender-beats-packs/) / [EN](https://shardbeats.github.io/tutoriales/en/exportar-vender-beats-packs/)
+- [Efectos clave sin comprar nada](https://shardbeats.github.io/tutoriales/efectos-clave-sin-comprar-nada/) / [EN](https://shardbeats.github.io/tutoriales/en/efectos-clave-sin-comprar-nada/)
+
+## Web tools
+
+- [Delay + reverb](https://shardbeats.github.io/web-tools/delay-reverb/) / [EN](https://shardbeats.github.io/web-tools/en/delay-reverb/)
+- [Metronome](https://shardbeats.github.io/web-tools/metronome/) / [EN](https://shardbeats.github.io/web-tools/en/metronome/)
+
+## Policies and more
+
+- [Privacy (tools)](https://shardbeats.github.io/tools/privacy.html) — analytics, consent, data use for TRAKK SUITE pages.
+- [Privacy (landing)](https://shardbeats.github.io/landing/privacy.html) — email list, Mailchimp, consent for the free pack.
+- [Sound kits on BeatStars](https://www.beatstars.com/shardbeats/sound-kits)
+- [YouTube](https://youtube.com/@shardbeats) · [Tutorials on YouTube](https://www.youtube.com/@ShardBtmking) · [Instagram](https://instagram.com/shardbeats) · [Spotify](https://open.spotify.com/artist/2LVt1TvGkhk4PYkMR1zANI)
+- Apps: GPL-3.0-only (versions published before 2026-11-23 remain MIT). Site content: CC BY-NC-SA 4.0.
