@@ -37,6 +37,7 @@ TOOLS = [
         "slug": "trakkconverter",
         "name": "TRAKKCONVERTER",
         "version": "1.3.0",
+        "size": {"es": "~215 MB (portable .zip)", "en": "~215 MB (portable .zip)"},
         "repo": "https://github.com/shardbeats/TRAKKCONVERTER",
         "category": "MultimediaApplication",
         "video": {
@@ -113,6 +114,7 @@ TOOLS = [
         "slug": "trakkstudio",
         "name": "TRAKKSTUDIO",
         "version": "1.0",
+        "size": {"es": "Instalador ~203 MB · Portable ~301 MB", "en": "Installer ~203 MB · Portable ~301 MB"},
         "repo": "https://github.com/shardbeats/TRAKKSTUDIO",
         "category": "MultimediaApplication",
         "es": {
@@ -182,6 +184,7 @@ TOOLS = [
         "slug": "trakknormalizer",
         "name": "TRAKKNORMALIZER",
         "version": "1.1.0",
+        "size": {"es": "~215 MB (portable .zip)", "en": "~215 MB (portable .zip)"},
         "repo": "https://github.com/shardbeats/TRAKKNORMALIZER",
         "category": "MultimediaApplication",
         "es": {
@@ -251,6 +254,7 @@ TOOLS = [
         "slug": "trakkname",
         "name": "TRAKKNAME",
         "version": "1.3.0",
+        "size": {"es": "~48 MB (portable .zip)", "en": "~48 MB (portable .zip)"},
         "repo": "https://github.com/shardbeats/TRAKKNAME",
         "android": "https://github.com/shardbeats/TRAKKNAME-IONIC",
         "category": "MultimediaApplication",
@@ -321,6 +325,7 @@ TOOLS = [
         "slug": "trakkout",
         "name": "TRAKKOUT",
         "version": "1.0.3",
+        "size": {"es": "Instalador ~109 MB · Portable ~163 MB", "en": "Installer ~109 MB · Portable ~163 MB"},
         "repo": "https://github.com/shardbeats/TRAKKOUT",
         "category": "MultimediaApplication",
         "video": {
@@ -397,6 +402,7 @@ TOOLS = [
         "slug": "trakklicense",
         "name": "TRAKKLICENSE",
         "version": "1.0.0",
+        "size": {"es": "~58 MB (portable .zip)", "en": "~58 MB (portable .zip)"},
         "repo": "https://github.com/shardbeats/TRAKKLICENSE",
         "category": "BusinessApplication",
         "es": {
@@ -466,6 +472,7 @@ TOOLS = [
         "slug": "trakkart",
         "name": "TRAKKART",
         "version": "1.4.0",
+        "size": {"es": "Instalador ~106 MB · Portable ~152 MB", "en": "Installer ~106 MB · Portable ~152 MB"},
         "repo": "https://github.com/shardbeats/TRAKKART",
         "category": "MultimediaApplication",
         "hero_video": True,
@@ -560,6 +567,9 @@ UI = {
         "how": "Cómo se usa",
         "specs": "Ficha técnica",
         "spec_version": "Versión",
+        "spec_size": "Tamaño",
+        "download_note": "Build sin firmar: si SmartScreen avisa, pulsa «Más información» → «Ejecutar de todas formas». El SHA-256 de cada archivo está en su release. Para Windows 10/11.",
+        "footer_software": "Software TRAKK: GPL-3.0-only",
         "faq_title": "Preguntas frecuentes",
         "others": "Otras herramientas de la suite",
         "others_lead": "Siete herramientas independientes. Usa solo la que necesites.",
@@ -568,7 +578,7 @@ UI = {
         "footer_legal": "Privacidad",
         "footer_cookies": "Cookies",
         "footer_pack": "Pack de beats gratis",
-        "footer_license": "Licencia del sitio: CC BY-NC-SA 4.0",
+        "footer_license": "Textos e imágenes del sitio: CC BY-NC-SA 4.0",
         "footer_brand": "canal y sitio ShardBeats",
         "consent_text": "<strong>Cookies y analítica.</strong> Usamos Google Analytics para contar visitas y clics en descargas. Puedes aceptar o rechazar; con \"Rechazar\" no se guarda ninguna cookie de medición.",
         "consent_more": "Política de privacidad",
@@ -599,6 +609,9 @@ UI = {
         "how": "How to use it",
         "specs": "Specifications",
         "spec_version": "Version",
+        "spec_size": "Size",
+        "download_note": "Unsigned build: if SmartScreen warns you, click \"More info\" → \"Run anyway\". The SHA-256 of every file is in its release. For Windows 10/11.",
+        "footer_software": "TRAKK software: GPL-3.0-only",
         "faq_title": "Frequently asked questions",
         "others": "Other tools in the suite",
         "others_lead": "Seven independent tools. Use only the ones you need.",
@@ -607,7 +620,7 @@ UI = {
         "footer_legal": "Privacy",
         "footer_cookies": "Cookies",
         "footer_pack": "Free beat pack",
-        "footer_license": "Site license: CC BY-NC-SA 4.0",
+        "footer_license": "Site texts & images: CC BY-NC-SA 4.0",
         "footer_brand": "ShardBeats channel & site",
         "consent_text": "<strong>Cookies and analytics.</strong> We use Google Analytics to count visits and download clicks. You can accept or decline; choosing \"Decline\" stores no measurement cookie.",
         "consent_more": "Privacy policy",
@@ -735,6 +748,7 @@ $subnav
         <a class="repo-link" href="$repo" target="_blank" rel="noopener">$repo_label</a>
 $android_link
       </div>
+      <p style="margin-top:12px;">$download_note</p>
 $hero_media
     </div>
   </section>
@@ -793,7 +807,7 @@ $others_cards
 
   <footer>
     <p>Shard Btmkr - Dario Garcia - $footer_brand - La Piedad, Mich. - <a href="https://github.com/shardbeats">github.com/shardbeats</a></p>
-    <p><a href="${root_rel}privacy.html">$footer_legal</a> · <a href="#consent-banner" data-consent-reset>$footer_cookies</a> · <a href="$home_pack">$footer_pack</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">$footer_license</a> · <a href="$alt_other" hreflang="$otherlang" lang="$otherlang2">$lang_switch_full</a></p>
+    <p><a href="${root_rel}privacy.html">$footer_legal</a> · <a href="#consent-banner" data-consent-reset>$footer_cookies</a> · <a href="$home_pack">$footer_pack</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">$footer_license</a> · $footer_software · <a href="$alt_other" hreflang="$otherlang" lang="$otherlang2">$lang_switch_full</a></p>
   </footer>
 
   <div id="consent-banner" class="consent" role="dialog" aria-live="polite" aria-label="$consent_label" hidden>
@@ -1019,7 +1033,7 @@ def build(tool, lang):
 
     specs_rows = '\n'.join(
         '          <tr><th scope="row">%s</th><td>%s</td></tr>' % (esc(k), esc(v))
-        for k, v in [('Version', tool['version'])] + t['specs']
+        for k, v in [('Version', tool['version']), (ui['spec_size'], tool['size'][lang])] + t['specs']
     )
 
     faq_html = '\n'.join(

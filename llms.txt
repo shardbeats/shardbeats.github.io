@@ -5,7 +5,7 @@
 Canonical site: https://shardbeats.github.io/
 Spanish (default): https://shardbeats.github.io/
 English: https://shardbeats.github.io/en/
-Last updated: 2026-12-05
+Last updated: 2026-12-25
 Author: Dario Garcia (Shard Btmkr), La Piedad, Michoacan, Mexico
 Source: https://github.com/shardbeats
 Contact: https://github.com/shardbeats
@@ -15,7 +15,7 @@ Contact: https://github.com/shardbeats
 - [ShardBeats home (ES)](https://shardbeats.github.io/) — free offline tools + free beat packs for beatmakers.
 - [ShardBeats home (EN)](https://shardbeats.github.io/en/) — same hub in English.
 - [TRAKK SUITE tools (ES)](https://shardbeats.github.io/tools/) — the 7 free offline tools. [English](https://shardbeats.github.io/tools/en/)
-- [Free beat pack (ES)](https://shardbeats.github.io/landing/) — 5 beats in WAV + 25 stems, royalty-free. [English](https://shardbeats.github.io/landing/en/)
+- [Free beat pack (ES)](https://shardbeats.github.io/landing/) — 5 beats in WAV + 125 stems (25 per beat), commercial license included. [English](https://shardbeats.github.io/landing/en/)
 - [Tutorials (ES)](https://shardbeats.github.io/tutoriales/) — honest beatmaking guides with own videos. [English](https://shardbeats.github.io/tutoriales/en/)
 - [Web tools (ES)](https://shardbeats.github.io/web-tools/) — delay/reverb and metronome in the browser. [English](https://shardbeats.github.io/web-tools/en/)
 
