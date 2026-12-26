@@ -18,7 +18,7 @@ Contact: https://github.com/shardbeats
 
 ## Optional
 
-- [Privacy policy](https://shardbeats.github.io/landing/privacy.html) — email list, Mailchimp, Google Analytics and consent.
+- [Privacy policy](https://shardbeats.github.io/landing/privacy.html) — email list, Kit, Google Analytics and consent.
 - [TRAKK SUITE tools](https://shardbeats.github.io/tools/) — the author's offline tools for beatmakers.
 - [BeatStars sound kits](https://www.beatstars.com/shardbeats/sound-kits)
 - [YouTube](https://youtube.com/@shardbeats)

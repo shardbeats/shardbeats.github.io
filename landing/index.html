@@ -232,19 +232,7 @@
           <div class="hero-form" id="descargar">
             <h2>Descarga tu pack gratis</h2>
             <p>Sin tarjeta. Solo tu correo.</p>
-            <form action="https://hotmail.us12.list-manage.com/subscribe/post?u=12fdd35af3ef02ae3965c4142&amp;id=6f64dc4fab&amp;f_id=00e189e3f0" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate" target="_blank" novalidate>
-              <label for="mce-EMAIL">Tu correo</label>
-              <input type="email" name="EMAIL" id="mce-EMAIL" aria-label="Tu correo electrónico" placeholder="tu@email.com" aria-describedby="form-status" autocomplete="email" inputmode="email" maxlength="254" required value="" />
-              <label class="consent-check">
-                <input type="checkbox" name="CONSENT" id="mce-CONSENT" value="yes" aria-describedby="form-status" required />
-                <span>Acepto recibir el pack y los packs semanales por email.</span>
-              </label>
-              <div hidden=""><input type="hidden" name="tags" value="10510917" /></div>
-              <div aria-hidden="true" style="position:absolute;left:-5000px;"><input type="text" name="b_12fdd35af3ef02ae3965c4142_6f64dc4fab" tabindex="-1" value="" /></div>
-              <button type="submit" name="subscribe" id="mc-embedded-subscribe" class="btn">Envíame el pack gratis</button>
-            </form>
-            <p id="form-status" role="status" tabindex="-1"></p>
-            <div id="dl-now" style="display:none;margin-top:14px;"><a class="btn btn-purple" href="https://drive.google.com/drive/folders/1JXlk1swf-pW6axQeMRgxDfp-Hmjn-O2e?usp=sharing" target="_blank" rel="noopener">Descargar ahora (WAV + stems)</a></div>
+            <script async data-uid="013833cdb9" src="https://shardb.kit.com/013833cdb9/index.js"></script>
             <p class="micro">Sin spam. Cancela cuando quieras. Consulta la <a href="privacy.html">política de privacidad</a>. Si no ves el correo, revisa spam/promociones.</p>
           </div>
         </div>
@@ -403,7 +391,7 @@
   </footer>
 
   <div id="consent-banner" class="consent" role="dialog" aria-live="polite" aria-label="Consentimiento de cookies" hidden>
-    <p><strong>Cookies y analítica.</strong> Usamos Google Analytics y Mailchimp para medir visitas y suscripciones. Puedes aceptar o rechazar; con "Rechazar" no se guarda ninguna cookie de medición. <a href="privacy.html">Política de privacidad</a>.</p>
+    <p><strong>Cookies y analítica.</strong> Usamos Google Analytics y Kit para medir visitas y suscripciones. Puedes aceptar o rechazar; con "Rechazar" no se guarda ninguna cookie de medición. <a href="privacy.html">Política de privacidad</a>.</p>
     <div class="consent-actions">
       <button class="consent-btn ghost" type="button" data-consent="denied">Rechazar</button>
       <button class="consent-btn" type="button" data-consent="granted">Aceptar</button>
@@ -441,34 +429,6 @@
         });
       }
 
-      var form = document.getElementById('mc-embedded-subscribe-form');
-      if(!form) return;
-      form.addEventListener('submit', function(e){
-        var emailInput = document.getElementById('mce-EMAIL');
-        var status = document.getElementById('form-status');
-        var email = emailInput.value.trim();
-        var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-        if(!re.test(email)){ e.preventDefault(); status.textContent='Por favor escribe un email válido.'; emailInput.setAttribute('aria-invalid','true'); status.focus(); return; }
-        var consent = document.getElementById('mce-CONSENT');
-        if (consent && !consent.checked) {
-          e.preventDefault();
-          status.textContent='Marca la casilla para aceptar recibir el pack por email.';
-          status.focus();
-          return;
-        }
-        emailInput.removeAttribute('aria-invalid');
-        status.textContent='Listo. Revisa tu bandeja (y spam/promociones si no lo ves).';
-        document.getElementById('form-status').focus();
-        var submitBtn = document.getElementById('mc-embedded-subscribe');
-        if (submitBtn) { submitBtn.disabled = true; setTimeout(function(){ submitBtn.disabled = false; }, 8000); }
-        gtag('event', 'generate_lead', { form: 'pack_gratis', language: 'es' });
-        setTimeout(function(){ var d=document.getElementById('dl-now'); if(d) d.style.display='block'; }, 800);
-      });
-
-      document.querySelectorAll('a[href*="drive.google.com"]').forEach(function(a){
-        a.addEventListener('click', function(){
-          gtag('event', 'file_download', { file_name: 'pack_beats_wav_stems', link_url: a.href, language: 'es' });
-        });
       });
 
       if (new URLSearchParams(location.search).get('subscribed') === '1') {
