@@ -1117,8 +1117,8 @@ def build(tool, lang):
     video_script = ''
     hero_media = '\n'.join([
         '      <figure class="shot">',
-        '        <img src="$shot" alt="$shot_alt" width="$shot_w" height="$shot_h" loading="lazy" />',
-        '        <figcaption>$name v$version</figcaption>',
+        '        <img src="' + shot_rel + '" alt="' + esc(ui['screenshot_alt'].format(name=tool['name'])) + '" width="' + str(shot_w) + '" height="' + str(shot_h) + '" loading="lazy" />',
+        '        <figcaption>' + tool['name'] + ' v' + tool['version'] + '</figcaption>',
         '      </figure>',
     ])
     if tool.get('video'):
